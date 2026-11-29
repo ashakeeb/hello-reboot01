@@ -1,4 +1,5 @@
 #!/bin/bash
 
 # Default is "World"
-each "Hello, $1"
+name=${1:-"World"}
+echo "Hello, $name"
